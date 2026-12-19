@@ -6,3 +6,5 @@
 - 2026-12-17 — they built a snowman outside her window🥺❤️ — Mia has a broken leg on the first snow day; her friends build a waving "get well" snowman outside her window.
 - 2026-12-18 — she shared her lunch with the new kid🥺❤️ — new kid Ben forgot his lunch on his first day; Lily sits with him and splits her sandwich; now he brings heart cookies for two.
 - 2026-12-18 — he built a tiny ramp for the ducklings🥺❤️ — ducklings can't climb a curb to their pond; Sam, 8, makes a ramp from an old board; now the ducks greet him every morning.
+- 2026-12-19 — she walked the lost puppy all the way home🥺❤️ — Zoe, 9, finds lost puppy Biscuit under a park bench; his tag says 12 Maple St, so she carries him home to Max, 6, who'd searched all day; now they walk him together.
+- 2026-12-19 — nobody came to her lemonade stand🥺❤️ — Rosie, 6, opens a lemonade stand but nobody stops; big brother Theo sees from the window and tells the whole street; she sells out and saves the last cup for him.
