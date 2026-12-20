@@ -8,3 +8,5 @@
 - 2026-12-18 — he built a tiny ramp for the ducklings🥺❤️ — ducklings can't climb a curb to their pond; Sam, 8, makes a ramp from an old board; now the ducks greet him every morning.
 - 2026-12-19 — she walked the lost puppy all the way home🥺❤️ — Zoe, 9, finds lost puppy Biscuit under a park bench; his tag says 12 Maple St, so she carries him home to Max, 6, who'd searched all day; now they walk him together.
 - 2026-12-19 — nobody came to her lemonade stand🥺❤️ — Rosie, 6, opens a lemonade stand but nobody stops; big brother Theo sees from the window and tells the whole street; she sells out and saves the last cup for him.
+- 2026-12-20 — she knitted a scarf for the mailman🥺❤️ — Ava, 8, sees mailman Mr. Sam shivering on his snowy route with no scarf; Grandma teaches her to knit, she works three days and hides it in his mailbox; now he wears it and waves at her window every day.
+- 2026-12-20 — they built a new home for the little bird🥺❤️ — a storm blows down a little bird's nest; Noah, 7, finds her alone in the grass; he and Dad build a birdhouse, Noah paints it with hearts, they hang it in the old tree; she moves in and now her 3 babies sing to him every morning.
