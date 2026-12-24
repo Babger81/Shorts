@@ -9,3 +9,15 @@ Add a line whenever a video is scheduled on Instagram.
 - 2026-12-24 21:00 — she-knitted-a-scarf-for-the-mailman
 - 2026-12-25 09:00 — he-held-his-umbrella-over-a-kitten
 - 2026-12-25 15:00 — he-chose-the-oldest-dog-at-the-shelter
+- 2026-12-26 15:00 — they-built-a-snowman-outside-her-window
+- 2026-12-27 15:00 — she-made-his-whole-day
+- 2026-12-28 15:00 — she-walked-the-lost-puppy-home
+- 2026-12-29 15:00 — the-kids-surprised-their-bus-driver
+- 2026-12-30 15:00 — they-made-pancakes-for-their-tired-mom
+- 2026-12-31 15:00 — she-taught-grandpa-to-ride-a-bike
+- 2027-01-01 15:00 — they-built-a-new-home-for-the-little-bird
+- 2027-01-02 15:00 — he-built-a-tiny-ramp-for-the-ducklings
+- 2027-01-03 15:00 — nobody-came-to-her-lemonade-stand
+- 2027-01-04 15:00 — she-shared-her-lunch-with-the-new-kid
+- 2027-01-05 15:00 — he-secretly-watered-her-garden
+- 2027-01-06 15:00 — he-brought-back-her-lost-bunny
