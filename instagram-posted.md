@@ -21,3 +21,5 @@ Add a line whenever a video is scheduled on Instagram.
 - 2027-01-04 15:00 — she-shared-her-lunch-with-the-new-kid
 - 2027-01-05 15:00 — he-secretly-watered-her-garden
 - 2027-01-06 15:00 — he-brought-back-her-lost-bunny
+- 2026-12-25 12:00 — she-brought-cocoa-to-the-snowplow-driver
+- 2026-12-25 18:00 — he-fixed-his-sisters-teddy-bear
