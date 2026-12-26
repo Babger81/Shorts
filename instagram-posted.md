@@ -23,3 +23,5 @@ Add a line whenever a video is scheduled on Instagram.
 - 2027-01-06 15:00 — he-brought-back-her-lost-bunny
 - 2026-12-25 12:00 — she-brought-cocoa-to-the-snowplow-driver
 - 2026-12-25 18:00 — he-fixed-his-sisters-teddy-bear
+- 2026-12-26 12:00 — he-gave-her-his-balloon
+- 2026-12-26 18:00 — they-painted-his-old-fence
