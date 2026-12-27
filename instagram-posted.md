@@ -25,3 +25,5 @@ Add a line whenever a video is scheduled on Instagram.
 - 2026-12-25 18:00 — he-fixed-his-sisters-teddy-bear
 - 2026-12-26 12:00 — he-gave-her-his-balloon
 - 2026-12-26 18:00 — they-painted-his-old-fence
+- 2026-12-27 12:00 — he-chased-her-rolling-oranges
+- 2026-12-27 18:00 — she-gave-him-the-stars
