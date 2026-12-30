@@ -17,3 +17,6 @@ Add a line whenever a video is scheduled on Instagram.
 - 2027-01-06 15:00 — he-brought-back-her-lost-bunny
 - 2026-12-29 12:00 — he-didnt-have-enough-for-moms-flowers
 - 2026-12-29 18:00 — she-learned-sign-language-for-her-friend
+- 2026-12-30 12:00 — he-made-a-card-for-the-garbage-truck-driver
+- 2026-12-30 18:00 — she-walked-her-old-neighbors-dog
+- 2026-12-30 16:00 — she-made-his-whole-day
