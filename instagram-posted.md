@@ -20,3 +20,6 @@ Add a line whenever a video is scheduled on Instagram.
 - 2026-12-30 12:00 — he-made-a-card-for-the-garbage-truck-driver
 - 2026-12-30 18:00 — she-walked-her-old-neighbors-dog
 - 2026-12-30 16:00 — she-made-his-whole-day
+- 2026-12-31 12:00 — new-years-eve-at-grandmas-window
+- 2026-12-31 18:00 — she-built-a-house-for-the-stray-cat
+- 2026-12-31 16:00 — they-built-a-snowman-outside-her-window
