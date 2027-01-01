@@ -23,3 +23,6 @@ Add a line whenever a video is scheduled on Instagram.
 - 2026-12-31 12:00 — new-years-eve-at-grandmas-window
 - 2026-12-31 18:00 — she-built-a-house-for-the-stray-cat
 - 2026-12-31 16:00 — they-built-a-snowman-outside-her-window
+- 2027-01-01 12:00 — he-shoveled-the-whole-street
+- 2027-01-01 18:00 — she-read-to-the-shy-shelter-puppy
+- 2027-01-01 16:00 — he-chased-her-rolling-oranges
