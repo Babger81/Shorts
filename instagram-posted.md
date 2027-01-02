@@ -26,3 +26,6 @@ Add a line whenever a video is scheduled on Instagram.
 - 2027-01-01 12:00 — he-shoveled-the-whole-street
 - 2027-01-01 18:00 — she-read-to-the-shy-shelter-puppy
 - 2027-01-01 16:00 — he-chased-her-rolling-oranges
+- 2027-01-02 12:00 — he-fed-the-hungry-winter-birds
+- 2027-01-02 18:00 — she-welcomed-the-new-kid-next-door
+- 2027-01-02 16:00 — he-chose-the-oldest-dog-at-the-shelter
